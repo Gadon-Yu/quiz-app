@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'PingFang SC', 'Microsoft YaHei', '微软雅黑', sans-serif;
+  background: #f0f4f8;
+  min-height: 100vh;
+}
